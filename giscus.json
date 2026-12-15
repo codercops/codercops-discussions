@@ -1,0 +1,4 @@
+{
+  "origins": ["https://blog.codercops.com", "https://www.blog.codercops.com"],
+  "originsRegex": ["https://local\\.codercops\\.com:[0-9]+", "http://localhost:[0-9]+"]
+}
